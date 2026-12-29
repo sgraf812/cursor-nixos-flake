@@ -106,9 +106,9 @@
       packages.${system} = {
         default = self.packages.${system}.cursor;
         cursor = buildCursor {
-          version = "3.36.17";
-          url = "https://downloads.cursor.com/production/5c09263f429eb7cf507fe340eafd085d06af34b3/linux/x64/Cursor-3.36.17-x86_64.AppImage";
-          sha256 = "0n4hyglikp0675q1fpwig7s1rcv93al42a3n9nwh38bpmdd64jdy";  # Will be updated by GitHub Actions
+          version = "3.36.19";
+          url = "https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/linux/x64/Cursor-3.36.19-x86_64.AppImage";
+          sha256 = "08cgl40jjizh8wg60896n4cv0f1sx02grw28cs053m4q9jvbrabc";  # Will be updated by GitHub Actions
         };
       };
 
